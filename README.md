@@ -1,20 +1,8 @@
 # Vue Syntax (Restricted Mode)
 
-Syntax highlighting for `.vue` files in VS Code's [Restricted Mode](https://code.visualstudio.com/docs/editing/workspaces/workspace-trust).
+**Deprecated.** Since 3.4.0, [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) highlights `.vue` files in VS Code's [Restricted Mode](https://code.visualstudio.com/docs/editing/workspaces/workspace-trust) itself ([vuejs/language-tools#6347](https://github.com/vuejs/language-tools/pull/6347)). Update Vue (Official) and uninstall this extension.
 
-[Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) is disabled in Restricted Mode, which every newly opened folder starts in since VS Code 1.126, so `.vue` files show up as plain text until you trust the folder. This extension is Vue (Official)'s grammars and nothing else. It contains no code, so VS Code enables it in Restricted Mode.
-
-Install it alongside Vue (Official), not instead of it. In a trusted folder both are enabled, and since they carry the same grammar, highlighting doesn't change.
-
-Disable it wherever you disable Vue (Official). It also carries Vue (Official)'s grammar injections and language configuration for other languages, such as HTML, Pug and Markdown.
-
-## How it's built
-
-Every day, a workflow checks [vuejs/language-tools](https://github.com/vuejs/language-tools) for a new stable release. When there is one, it takes that release's grammars and language configuration, along with the `package.json` entries that register them, and publishes them under the same version number as Vue (Official).
-
-## When to uninstall it
-
-[vuejs/language-tools#6347](https://github.com/vuejs/language-tools/pull/6347) would let Vue (Official) keep its grammars in Restricted Mode itself. If that lands, you won't need this.
+This extension was Vue (Official)'s grammars and nothing else, packaged without code so that VS Code would enable them in Restricted Mode.
 
 ## License
 
